@@ -1,0 +1,5 @@
+$ cat deploy/chave.json
+{"usuario": "deploy-bot", "politica": "politica.json", "expira_em": null}
+$ python3 checar_chave.py deploy/
+deploy-bot: a chave não expira nunca
+deploy-bot: pode fazer '*' em '*' (tudo, em tudo)

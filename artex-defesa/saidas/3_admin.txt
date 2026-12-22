@@ -1,0 +1,5 @@
+$ curl -i http://127.0.0.1:8099/admin
+HTTP/1.0 200 OK
+Content-Type: text/plain; charset=utf-8
+
+Painel admin: 2 pedidos, exportar clientes, apagar tudo

@@ -1,0 +1,5 @@
+$ curl "http://127.0.0.1:8099/pedido?id=abc"
+Traceback (most recent call last):
+  File "/private/tmp/loja_artex/app.py", line 22, in do_GET
+    pid = int(parse_qs(url.query)["id"][0])
+ValueError: invalid literal for int() with base 10: 'abc'

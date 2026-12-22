@@ -1,0 +1,15 @@
+Finding:     ghp_xMA0••••••••
+Secret:      ghp_xMA0••••••••
+RuleID:      github-pat
+Entropy:     4.871928
+File:        config.py
+Line:        1
+Commit:      81a3a4fbbd98a74d7a217b46960b76b6d5b5ec1f
+Author:      demo
+Email:       demo@example.com
+Date:        2026-12-22T04:39:06Z
+Fingerprint: 81a3a4fbbd98a74d7a217b46960b76b6d5b5ec1f:config.py:github-pat:1
+
+1:39AM INF 2 commits scanned.
+1:39AM INF scanned ~1512 bytes (1.51 KB) in 181ms
+1:39AM WRN leaks found: 1
