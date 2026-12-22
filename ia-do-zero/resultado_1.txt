@@ -1,0 +1,14 @@
+4500 nomes de treino, 500 de prova, 4192 números ajustáveis
+antes do treino, depois de 'mari': n 7%, q 6%, c 6%, h 5%, y 5%
+passo    0 |   0.0 s | erro na prova 3.37 | utjhnkufmnxlfwpf cvthmmoub yxabvupgrrmdjjsz eqioqb ebiebkxuveogccfy pswyszalzpwclgpo
+passo  100 |   2.6 s | erro na prova 2.28 | sijcien dioliill vocane emane edica mersis
+passo  500 |  12.7 s | erro na prova 2.17 | ricane clidele toairle eline ediefnio leoris
+passo 1000 |  25.3 s | erro na prova 2.10 | rugielldo cliciene tracine eliso edicalton luzoni
+passo 2000 |  50.2 s | erro na prova 1.99 | rosildo arlene uzacile demina danda loroni
+depois de 'mari': a 20%, n 14%, s 13%, l 9%, c 7%
+depois de 'fr': a 51%, e 22%, o 12%, i 11%, u 1%
+depois de 'jo': s 42%, n 16%, a 10%, m 6%, r 6%
+depois de 'edils': o 68%, a 17%, fim 5%, e 5%, s 2%
+primeiros 20: rosildo* irlhane surleno idelson dilana lausa raneson elsanile vanglina clena rosona marlino hevina isoni dilsa lauzin lionar audelly gelene jadsaine
+de 200: 23 estavam no treino, 1 na prova, 176 em nenhum dos dois
+inventados: irlhane surleno idelson dilana lausa raneson elsanile vanglina clena rosona marlino hevina isoni dilsa lauzin lionar audelly gelene jadsaine cloani deneline erdi mailana evanie laona erildo lauedia milenio culcisa olaeni vane joria aniton mariselde adine lamy gilla clane ariste leisson alenile evanida luena cawaldina wallleo joseldo soaleni meldo dabre bronieile wirando narlin cladis glao eracicie crane ilane jenilo isalile soslio natilena testia armina alizia maill sura ediare selis alucia euzias jaton dilla adanina laulte thanio gildes isan lianilda wanalina derne naliana eliseina naon inana agmar adizeli manila silson helli cracia carciele ranilson josel carcilton ednilde aldia loriama tamiano addiane gira iemmalde celida anara lauline ranicha neil alyna elivane ianelende derlia herende mail adia varele evilda marasa adoni natia thelana edelia inarize denile laulyn jevine esthe neuni belton oriceltia carlina gurneiz nirlano altone marista marlisa thollio abenira rania ebeli thomira lhana alis odimar karlein dozara kacila illa naridiane ailane racira edieli irle arliana evagria edicar dilvar adida resel tally olar hile joanite ileo jozia leiane aran gratiela koner loriana marila derison ausine jerny eryanely laanis licis lilsania

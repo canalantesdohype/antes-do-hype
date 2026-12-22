@@ -1,0 +1,14 @@
+2249 nomes de treino, 500 de prova, 4192 números ajustáveis
+antes do treino, depois de 'mari': k 6%, t 6%, z 6%, u 6%, y 5%
+passo    0 |   0.0 s | erro na prova 3.33 | wtlgpktimnwjhtoj cvsiomoubawht zxbbwrokqoqcjjtz enjpra ebkebkxvtfmfcbfx qtuyuyanyqxckhoo
+passo  100 |   3.0 s | erro na prova 2.32 | pondiaia curbia tuacuindima dimei danda juruita
+passo  500 |  14.8 s | erro na prova 2.15 | pondial boraibim tuaciria cangua canabare ititita
+passo 1000 |  29.3 s | erro na prova 2.09 | romandia coranedia tuacuri canera canabara maruru
+passo 2000 |  58.3 s | erro na prova 2.01 | rondeira brigracu tualorinho cango canabaria mortis
+depois de 'mari': n 27%, fim 9%, t 7%, c 7%, r 7%
+depois de 'fr': a 37%, o 26%, i 14%, e 9%, u 7%
+depois de 'jo': r 24%, n 10%, u 9%, c 8%, t 7%
+depois de 'edils': fim 51%, s 15%, t 11%, o 8%, a 4%
+primeiros 20: rondeira jundolanto cesse itutipeir para itais jauri catangeja lunhande lunaripolis oliuzas itusta itibi conta nantel meroiu atacaru ibaina ibau fortanta
+de 200: 6 estavam no treino, 1 na prova, 193 em nenhum dos dois
+inventados: rondeira jundolanto cesse itutipeir para itais jauri catangeja lunhande lunaripolis oliuzas itusta itibi conta nantel meroiu atacaru ibaina ibau fortanta reium itapeira araca tainopolis alambara birano caroraz aruco ce palano ubura itiaia sacaras tapiras corina uporai alcana araru itaipura uracu ancanei guaragai tapana tacane vonero tango lampora corjora salabi caruira morves itinha ronaca aroico manta hario verial aracaca itapolandia porrico parao aratucu ariraca ituti piambaru aigai urata molanalina taumairu cuararuna paraca andrail ituai pamantia moripolis itadane corianea claxara itaca porana ipuai itapina paraci napaliana saparenga murinai anagerdira tarape curai alapema iraica turumai cagaquiro talaria cacaia carapeirana parui almara itiaba sonfeira itagu paraciba sarananga corgo betigueira poringu carete renitiba prambe mangra macara uruba cavina itao tamacu parira parca tapial calgoe itatitiba itapana jucuba utiratu pinto paratai pexal buritinha itaco aquera itaui variri moriudi pacarela paratu itaporo tupueri acalinho canatirantia jaiaba mocoanolia aracana tubuo jiari mambalindia parambas baco sanail pino anorima arama eliracolia sorca parabia anape teluntendia caluno jataipu pacrania anoja itambu itamba pura lonanis saralino lambeu itapori tandia maraca caliporindis guinacuntia varixuri aratanga uboran soramba portaro porinal alatesi jande rocacas caderano iatapire sadalina talande pargui graimada itarupolis cuoleiros miraena satuna cadraba
