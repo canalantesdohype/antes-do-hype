@@ -1,0 +1,7 @@
+$ docker run -d --name aberto -p 8080:80 nginx:alpine
+b6d64e902e98
+$ docker run -d --name fechado -p 127.0.0.1:8081:80 nginx:alpine
+677f68b48728
+$ docker ps --format "{{.Names}}  {{.Ports}}"
+fechado  127.0.0.1:8081->80/tcp
+aberto  0.0.0.0:8080->80/tcp

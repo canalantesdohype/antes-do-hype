@@ -1,0 +1,7 @@
+Você é designer de interiores. Analise a foto sala.jpg: estilo atual, o que funciona, os 3 maiores problemas e a luz natural. Não invente medidas: diga o que precisaria medir. Responda em até 120 palavras, em tópicos curtos.
+Proponha um layout melhor para os móveis que já estão na sala: onde fica o sofá, a poltrona, a TV e o que sai. Explique o motivo de cada mudança em uma linha. Até 120 palavras.
+Orçamento total de R$ 3.000. Divida em três faixas (até R$ 500, até R$ 1.500, até R$ 3.000) e diga o que entra em cada uma. Até 120 palavras.
+Escolha uma paleta de 4 cores para combinar com a lareira de pedra e o piso de madeira. Para cada cor: nome, código hex e onde usar. Até 80 palavras.
+Dê 5 truques baratos para a sala parecer maior e mais clara. Uma linha cada.
+Monte a lista de compras da faixa de R$ 3.000: item, quantidade e preço aproximado em reais. Formato de tabela com total no fim. Diga que os preços são estimativa.
+Plano final da reforma: o que manter, trocar e descartar, e a ordem de execução em etapas com custo de cada etapa. Até 150 palavras.

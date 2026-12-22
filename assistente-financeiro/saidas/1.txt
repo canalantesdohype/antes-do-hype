@@ -1,0 +1,34 @@
+Eu não consegui rodar o script de cálculo porque o comando precisava da sua aprovação. Então li o arquivo inteiro (132 lançamentos, de setembro a novembro de 2026) e fiz as contas à mão. Para conferir, somei as categorias e o resultado bate com o total de cada mês, e a contagem de lançamentos também bate com o arquivo.
+
+## Entrou, saiu e sobrou por mês
+
+| Mês | Entrou | Saiu | Sobrou | % do salário guardado |
+|---|---:|---:|---:|---:|
+| Setembro | R$ 5.200,00 | R$ 4.352,44 | **R$ 847,56** | 16,3% |
+| Outubro | R$ 5.200,00 | R$ 4.646,53 | **R$ 553,47** | 10,6% |
+| Novembro | R$ 5.200,00 | R$ 4.513,22 | **R$ 686,78** | 13,2% |
+| **Total** | **R$ 15.600,00** | **R$ 13.512,19** | **R$ 2.087,81** | **13,4%** |
+
+## Gastos por categoria
+
+O extrato não traz categorias, então agrupei os lançamentos assim:
+- **Moradia:** aluguel, luz, internet e celular
+- **Saúde:** academia e farmácia
+- **Assinaturas:** streaming de vídeo e de música, app de idiomas e armazenamento na nuvem
+
+| Categoria | Set | Out | Nov | Total | % dos gastos |
+|---|---:|---:|---:|---:|---:|
+| Moradia | 1.820,92 | 1.820,92 | 1.792,17 | 5.434,01 | 40,2% |
+| Mercado | 977,76 | 1.144,54 | 1.130,45 | 3.252,75 | 24,1% |
+| App de delivery | 894,83 | 1.052,98 | 929,94 | 2.877,75 | 21,3% |
+| Transporte por app | 340,28 | 311,17 | 358,04 | 1.009,49 | 7,5% |
+| Saúde | 196,05 | 194,32 | 176,02 | 566,39 | 4,2% |
+| Assinaturas | 122,60 | 122,60 | 126,60 | 371,80 | 2,8% |
+| **Total** | **4.352,44** | **4.646,53** | **4.513,22** | **13.512,19** | 100% |
+
+## O que chama atenção
+
+- **O delivery é o maior gasto que dá para cortar.** São cerca de R$ 960 por mês, em 48 pedidos nos três meses. É quase o mesmo valor do mercado e mais do que você guardou em qualquer um dos meses.
+- **Pode haver uma cobrança em dobro em 18/10:** dois pedidos de delivery de R$ 67,40 no mesmo dia. Vale conferir com o app.
+- **O streaming de vídeo ficou mais caro.** Passou de R$ 55,90 para R$ 59,90 em novembro.
+- **Outubro foi o mês em que você menos guardou.** Mercado e delivery juntos subiram cerca de R$ 325 em relação a setembro.

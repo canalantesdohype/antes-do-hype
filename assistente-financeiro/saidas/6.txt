@@ -1,0 +1,40 @@
+Você junta a reserva em **14 meses**. Se começar em janeiro de 2027, ela fica completa em fevereiro de 2028.
+
+**Passo 1: quanto custam seus gastos fixos por mês**
+
+São as 9 cobranças que aparecem todo mês no extrato:
+
+| Cobrança | Valor mensal |
+|---|---:|
+| Aluguel | R$ 1.500,00 |
+| Conta de luz (média dos 3 meses) | R$ 161,54 |
+| Academia | R$ 99,90 |
+| Internet fibra | R$ 99,90 |
+| Streaming de vídeo | R$ 59,90 |
+| Plano de celular | R$ 49,90 |
+| App de idiomas | R$ 34,90 |
+| Streaming de música | R$ 21,90 |
+| Armazenamento na nuvem | R$ 9,90 |
+| **Total** | **R$ 2.037,84** |
+
+**Passo 2: qual é a meta**
+
+6 × R$ 2.037,84 = **R$ 12.227,04**
+
+**Passo 3: quantos meses leva**
+
+O orçamento guarda R$ 900 por mês.
+
+R$ 12.227,04 ÷ R$ 900 = 13,59 meses. Arredondando para cima, são **14 meses**.
+
+**Passo 4: conferindo**
+
+- Depois de 13 meses: 13 × 900 = R$ 11.700. Ainda faltam R$ 527,04.
+- Depois de 14 meses: 14 × 900 = R$ 12.600. A meta foi atingida e sobram R$ 372,96.
+
+**Se a folga de R$ 100 não for usada,** você guarda R$ 1.000 por mês. Aí são 12.227,04 ÷ 1.000 = 12,23 meses, ou seja, **13 meses**.
+
+Três observações:
+- A conta não inclui rendimento. Se a reserva ficar num investimento que rende, você chega à meta um pouco antes.
+- Ela supõe que os gastos fixos não mudam. Se o aluguel subir, a meta sobe junto.
+- Esta meta é menor que a da resposta anterior, de R$ 25.800. Aquela cobria 6 meses de **todos** os gastos. Esta cobre só os gastos fixos, como você pediu.

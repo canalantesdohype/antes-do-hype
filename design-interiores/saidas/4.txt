@@ -1,0 +1,8 @@
+**Paleta para combinar com a pedra e a madeira**
+
+- **Off-white quente**, `#EFE8DC`: paredes. Clareia a sala e não briga com a pedra.
+- **Verde-oliva**, `#6B6F4E`: capas, almofadas e cortinas. Puxa o verde da vista.
+- **Terracota**, `#B5643C`: almofadas, manta e objetos. Dá calor e conversa com o piso.
+- **Grafite**, `#3A3A38`: rack, molduras e luminárias. Ancora o conjunto e combina com o couro escuro.
+
+Teste amostras na parede: a luz lateral muda bastante como cada cor aparece.

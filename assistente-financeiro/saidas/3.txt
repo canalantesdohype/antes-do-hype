@@ -1,0 +1,18 @@
+Encontrei 9 cobranças que aparecem em todos os três meses. Para o custo anual, usei o valor mais recente de cada uma vezes 12.
+
+| Cobrança | Dia | Valor mensal | Custo em 1 ano | Mudou? |
+|---|---:|---:|---:|---|
+| Aluguel | 10 | R$ 1.500,00 | R$ 18.000,00 | |
+| Conta de luz | 12 | ~R$ 161,54 (média) | ~R$ 1.938,44 | ⚠️ varia: 171,12 → 171,12 → 142,37 |
+| Academia | 1 | R$ 99,90 | R$ 1.198,80 | |
+| Internet fibra | 15 | R$ 99,90 | R$ 1.198,80 | |
+| Streaming de vídeo | 3 | R$ 59,90 | R$ 718,80 | ⚠️ **subiu: 55,90 → 59,90 em novembro** |
+| Plano de celular | 15 | R$ 49,90 | R$ 598,80 | |
+| App de idiomas | 20 | R$ 34,90 | R$ 418,80 | |
+| Streaming de música | 7 | R$ 21,90 | R$ 262,80 | |
+| Armazenamento na nuvem | 22 | R$ 9,90 | R$ 118,80 | |
+| **Total** | | **~R$ 2.037,84** | **~R$ 24.454,04** | |
+
+- **O streaming de vídeo foi o único que aumentou de preço.** Subiu R$ 4,00 por mês, o que dá R$ 48,00 a mais por ano.
+- **A conta de luz muda por causa do consumo, não por reajuste.** Por isso usei a média dos três meses. Novembro saiu R$ 28,75 mais barato.
+- **Os gastos fixos levam cerca de 39% do salário,** quase todo esse valor é o aluguel. Academia e as quatro assinaturas somam R$ 226,50 por mês, ou R$ 2.718 por ano. É aí que dá para cortar, caso alguma não esteja sendo usada.

@@ -1,0 +1,133 @@
+data,descricao,valor
+2026-09-01,Academia,-99.90
+2026-09-01,App de delivery,-69.15
+2026-09-02,App de delivery,-36.34
+2026-09-02,Mercado,-168.93
+2026-09-03,App de delivery,-61.57
+2026-09-03,Streaming de vídeo,-55.90
+2026-09-04,Transporte por app,-24.50
+2026-09-05,Salário,5200.00
+2026-09-06,App de delivery,-66.42
+2026-09-07,App de delivery,-45.47
+2026-09-07,App de delivery,-67.22
+2026-09-07,App de delivery,-78.07
+2026-09-07,Streaming de música,-21.90
+2026-09-08,App de delivery,-55.21
+2026-09-09,App de delivery,-71.32
+2026-09-09,App de delivery,-71.42
+2026-09-09,Farmácia,-96.15
+2026-09-09,Mercado,-276.06
+2026-09-10,Aluguel,-1500.00
+2026-09-10,Transporte por app,-35.74
+2026-09-10,Transporte por app,-39.63
+2026-09-11,App de delivery,-39.60
+2026-09-11,App de delivery,-47.50
+2026-09-12,Conta de luz,-171.12
+2026-09-12,Transporte por app,-19.07
+2026-09-12,Transporte por app,-20.24
+2026-09-12,Transporte por app,-29.43
+2026-09-13,App de delivery,-39.35
+2026-09-13,Transporte por app,-16.97
+2026-09-15,Internet fibra,-99.90
+2026-09-15,Plano de celular,-49.90
+2026-09-15,Transporte por app,-28.41
+2026-09-15,Transporte por app,-30.89
+2026-09-16,Mercado,-191.63
+2026-09-20,App de delivery,-36.19
+2026-09-20,App de idiomas,-34.90
+2026-09-20,Transporte por app,-37.14
+2026-09-22,Armazenamento na nuvem,-9.90
+2026-09-22,Transporte por app,-20.70
+2026-09-23,App de delivery,-59.52
+2026-09-23,Mercado,-173.72
+2026-09-23,Transporte por app,-16.74
+2026-09-28,App de delivery,-50.48
+2026-09-28,Transporte por app,-20.82
+2026-09-29,Mercado,-167.42
+2026-10-01,Academia,-99.90
+2026-10-01,Farmácia,-94.42
+2026-10-02,App de delivery,-45.31
+2026-10-02,App de delivery,-71.23
+2026-10-02,Mercado,-260.17
+2026-10-03,Streaming de vídeo,-55.90
+2026-10-03,Transporte por app,-24.62
+2026-10-03,Transporte por app,-33.89
+2026-10-05,Salário,5200.00
+2026-10-05,Transporte por app,-27.74
+2026-10-07,App de delivery,-76.09
+2026-10-07,Streaming de música,-21.90
+2026-10-08,App de delivery,-65.81
+2026-10-08,Transporte por app,-39.93
+2026-10-09,App de delivery,-41.28
+2026-10-09,App de delivery,-68.62
+2026-10-09,App de delivery,-79.53
+2026-10-09,Mercado,-253.55
+2026-10-10,Aluguel,-1500.00
+2026-10-11,App de delivery,-44.57
+2026-10-12,Conta de luz,-171.12
+2026-10-13,App de delivery,-47.05
+2026-10-15,Internet fibra,-99.90
+2026-10-15,Plano de celular,-49.90
+2026-10-16,App de delivery,-52.80
+2026-10-16,Mercado,-179.09
+2026-10-17,Transporte por app,-21.29
+2026-10-18,App de delivery,-67.40
+2026-10-18,App de delivery,-67.40
+2026-10-18,Transporte por app,-36.52
+2026-10-19,App de delivery,-74.44
+2026-10-19,Transporte por app,-24.99
+2026-10-20,App de idiomas,-34.90
+2026-10-20,Transporte por app,-39.90
+2026-10-21,App de delivery,-55.65
+2026-10-21,App de delivery,-65.97
+2026-10-21,Transporte por app,-19.00
+2026-10-22,Armazenamento na nuvem,-9.90
+2026-10-22,Transporte por app,-25.55
+2026-10-23,Mercado,-273.95
+2026-10-24,App de delivery,-60.26
+2026-10-27,App de delivery,-69.57
+2026-10-28,Transporte por app,-17.74
+2026-10-30,Mercado,-177.78
+2026-11-01,Academia,-99.90
+2026-11-01,App de delivery,-61.95
+2026-11-02,Mercado,-265.89
+2026-11-03,Streaming de vídeo,-59.90
+2026-11-03,Transporte por app,-17.14
+2026-11-04,App de delivery,-74.17
+2026-11-05,App de delivery,-51.83
+2026-11-05,Salário,5200.00
+2026-11-05,Transporte por app,-18.21
+2026-11-06,App de delivery,-55.42
+2026-11-06,App de delivery,-59.27
+2026-11-06,Transporte por app,-21.63
+2026-11-07,Streaming de música,-21.90
+2026-11-07,Transporte por app,-32.82
+2026-11-07,Transporte por app,-38.22
+2026-11-08,App de delivery,-37.61
+2026-11-09,App de delivery,-78.73
+2026-11-09,Mercado,-241.28
+2026-11-10,Aluguel,-1500.00
+2026-11-10,App de delivery,-72.88
+2026-11-12,App de delivery,-74.54
+2026-11-12,Conta de luz,-142.37
+2026-11-13,Transporte por app,-39.88
+2026-11-15,Internet fibra,-99.90
+2026-11-15,Plano de celular,-49.90
+2026-11-16,App de delivery,-35.88
+2026-11-16,Mercado,-195.36
+2026-11-16,Transporte por app,-35.40
+2026-11-16,Transporte por app,-38.67
+2026-11-17,App de delivery,-62.40
+2026-11-17,Farmácia,-76.12
+2026-11-20,App de idiomas,-34.90
+2026-11-21,Transporte por app,-24.34
+2026-11-22,Armazenamento na nuvem,-9.90
+2026-11-23,Mercado,-258.96
+2026-11-24,App de delivery,-74.41
+2026-11-25,App de delivery,-43.04
+2026-11-25,App de delivery,-76.51
+2026-11-25,Transporte por app,-28.32
+2026-11-25,Transporte por app,-33.25
+2026-11-27,App de delivery,-71.30
+2026-11-28,Transporte por app,-30.16
+2026-11-30,Mercado,-168.96

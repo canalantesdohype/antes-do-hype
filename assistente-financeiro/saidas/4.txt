@@ -1,0 +1,9 @@
+Encontrei uma cobrança que parece duplicada, mais duas coisas que vale conferir. Fora isso, nenhum valor sai do padrão: delivery vai de R$ 35,88 a R$ 79,53, mercado de R$ 167,42 a R$ 276,06 e transporte de R$ 16,74 a R$ 39,93.
+
+| Data | Descrição | Valor | O que é estranho |
+|---|---|---:|---|
+| 18/10/2026 | App de delivery | R$ 67,40 | 🔴 **Provável cobrança em dobro.** Aparece duas vezes no mesmo dia, com o valor exato. É o único caso assim nos três meses. |
+| 09/09/2026 | App de delivery | R$ 71,32 e R$ 71,42 | 🟡 Dois pedidos no mesmo dia com só R$ 0,10 de diferença. Pode ser um pedido refeito com taxa diferente. Vale conferir. |
+| 03/11/2026 | Streaming de vídeo | R$ 59,90 | 🟡 Era R$ 55,90 em setembro e outubro. Não é erro, mas é um aumento que pode não ter sido avisado. |
+
+**O que fazer:** abra o histórico de pedidos do app de delivery do dia 18/10. Se só houve um pedido, peça o estorno de R$ 67,40.

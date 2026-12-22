@@ -1,0 +1,6 @@
+# do próprio computador
+http://127.0.0.1:8080 -> 200
+http://127.0.0.1:8081 -> 200
+# pelo IP da rede local (como outro aparelho da rede veria)
+http://192.168.x.x:8080 -> 200
+http://192.168.x.x:8081 -> sem resposta

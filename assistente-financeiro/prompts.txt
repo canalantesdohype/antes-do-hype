@@ -1,0 +1,6 @@
+Leia o arquivo extrato.csv (meu extrato de 3 meses). Agrupe os gastos por categoria e mostre, para cada mês, quanto entrou, quanto saiu e quanto sobrou. Responda em tabela.
+Para onde vai o meu dinheiro? Mostre as 3 maiores categorias com a porcentagem do gasto total e diga qual delas dá para reduzir mais fácil. Até 100 palavras.
+Liste todas as cobranças que se repetem todo mês (assinaturas e contas), com o valor mensal e quanto custam em um ano. Marque qualquer uma que mudou de preço.
+Procure qualquer coisa estranha no extrato: cobrança duplicada ou valor fora do padrão. Diga a data, a descrição e o valor.
+Monte um orçamento mensal para essa renda, com um teto por categoria, que deixe pelo menos R$ 800 por mês para uma reserva de emergência. Responda em tabela.
+Seguindo esse orçamento, em quantos meses eu junto uma reserva igual a 6 meses dos meus gastos fixos? Mostre a conta passo a passo.

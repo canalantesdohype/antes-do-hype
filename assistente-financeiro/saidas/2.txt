@@ -1,0 +1,9 @@
+| Categoria | Total (3 meses) | % do gasto |
+|---|---:|---:|
+| Moradia | R$ 5.434,01 | 40,2% |
+| Mercado | R$ 3.252,75 | 24,1% |
+| App de delivery | R$ 2.877,75 | 21,3% |
+
+Essas três somam 85,6% de tudo o que você gastou.
+
+**A mais fácil de reduzir é o delivery.** O aluguel é fixo e o mercado é essencial, mas o delivery é escolha. São uns R$ 960 por mês, em uns 16 pedidos. Se você cortar metade dos pedidos, sobram uns R$ 480 a mais por mês. Isso quase dobraria o que você guarda hoje, que é em média R$ 696.

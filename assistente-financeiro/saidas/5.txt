@@ -1,0 +1,20 @@
+A ideia é cortar quase só no delivery e deixar uma pequena folga para imprevistos. Os outros tetos ficam um pouco acima da sua média atual, para serem fáceis de cumprir.
+
+| Categoria | Média atual | Teto mensal | Diferença |
+|---|---:|---:|---:|
+| Moradia (aluguel, luz, internet, celular) | R$ 1.811,34 | R$ 1.820,00 | +8,66 |
+| Mercado | R$ 1.084,25 | R$ 1.100,00 | +15,75 |
+| App de delivery | R$ 959,25 | **R$ 600,00** | **−359,25** |
+| Transporte por app | R$ 336,50 | R$ 350,00 | +13,50 |
+| Saúde (academia, farmácia) | R$ 188,80 | R$ 200,00 | +11,20 |
+| Assinaturas | R$ 123,93 | R$ 130,00 | +6,07 |
+| Folga para imprevistos | — | R$ 100,00 | +100,00 |
+| **Total de gastos** | **R$ 4.504,06** | **R$ 4.300,00** | **−204,06** |
+| **Reserva de emergência** | **R$ 695,94** | **R$ 900,00** | **+204,06** |
+| **Renda** | R$ 5.200,00 | R$ 5.200,00 | |
+
+- **Assim você guarda pelo menos R$ 900 por mês.** Se a folga não for usada, ela vai para a reserva, e o valor sobe para R$ 1.000.
+- **R$ 600 de delivery dá uns 10 pedidos por mês.** Seu pedido médio é de R$ 59,95. Hoje você faz uns 16.
+- **Se passar do teto do delivery, tire da folga, nunca da reserva.**
+- **No primeiro dia do mês, transfira a reserva para uma conta separada,** antes de começar a gastar.
+- **Uma meta para a reserva é juntar uns 6 meses de gastos,** cerca de R$ 25.800. Guardando R$ 900 por mês, isso leva uns 2 anos e 5 meses.
