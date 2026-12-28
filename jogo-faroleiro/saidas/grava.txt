@@ -1,0 +1,4 @@
+contador depois da caminhada: 1/5
+quadros: 763
+esperando o tempo acabar...
+texto na tela: Faroleiro — pegue os 5 cristais e leve ao farol WASD / setas — andar Espaço — pular Arraste o mouse para girar a câmera · roda para zoom 1/5 0:00 Farol Minha luz está se apagando. Traga os cristais antes do amanhecer. O farol apagou O amanhecer chegou antes dos cristais. Tentar de novo

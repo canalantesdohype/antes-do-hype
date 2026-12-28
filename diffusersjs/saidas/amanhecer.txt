@@ -1,0 +1,6 @@
+prompt: A lighthouse on a cliff at dawn, oil painting
+carregando...
+WebGPU: sim
+modelo carregado em 4.5 s
+imagem pronta em 94.9 s
+fim

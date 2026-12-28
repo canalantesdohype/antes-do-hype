@@ -1,0 +1,6 @@
+prompt: A lighthouse on a cliff at dusk, oil painting
+carregando...
+WebGPU: sim
+modelo carregado em 194.7 s
+imagem pronta em 110.1 s
+fim

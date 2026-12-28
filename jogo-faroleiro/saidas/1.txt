@@ -1,0 +1,29 @@
+Escrevi o jogo em `index.html`, mas ainda não o rodei. A verificação de sintaxe do JavaScript precisava da sua permissão e não foi feita. Também tentei publicar uma página privada para teste no claude.ai, mas essa permissão não foi concedida. Então ainda não vi o jogo funcionando.
+
+**Para testar:** abra o arquivo no navegador. O Three.js 0.170.0 vem fixo do jsDelivr pelo importmap, então não precisa instalar nem compilar nada, só estar conectado à internet. Se o navegador bloquear o módulo ao abrir direto do disco, rode `npx serve` na pasta e use o endereço que ele mostrar.
+
+**O robô:**
+- **Corpo:** cilíndrico, com cinto laranja e um painel com LEDs piscando.
+- **Cabeça:** quadrada, com visor e olhos azuis que piscam de vez em quando.
+- **Lâmpada:** fica no topo, dentro de uma grade, e ilumina o chão ao redor de verdade, com um halo de brilho.
+- **Braços e pernas:** giram nos ombros e nos quadris.
+
+**As animações:**
+- **Parado:** o tronco respira, a cabeça olha em volta e a lâmpada pulsa devagar.
+- **Andando:** pernas e braços balançam em lados opostos, o corpo sobe e desce e se inclina para a frente. A lâmpada fica acesa sem piscar.
+- **Pulando:** o corpo se estica na saída e se achata ao cair. Os braços sobem enquanto ele sobe e abrem na queda, e a lâmpada brilha mais forte.
+
+**O mundo:**
+- **Ilha:** gramado sobre terra, com rocha irregular embaixo e cristais luminosos pendurados.
+- **Farol apagado no centro:** listras vermelhas e brancas, porta, janelas, galeria com grade e sala da lanterna com a lâmpada cinza, desligada.
+- **Ao redor:** árvores, pedras, cogumelos que brilham, vagalumes, rochas flutuando e nuvens bem abaixo.
+- **Céu:** estrelas e lua. A lua serve de luz principal da cena e projeta sombras.
+
+**Controles e física:**
+- **Andar:** WASD ou setas, na direção para onde a câmera está olhando.
+- **Pular:** espaço. O pulo ainda funciona se você apertar um pouco antes de tocar o chão ou logo depois de sair da beirada.
+- **Câmera:** segue o robô por trás. Arrastar o mouse gira a câmera e a roda do mouse dá zoom.
+- **Colisão:** o robô não atravessa o farol, as árvores nem as pedras.
+- **Queda:** se sair da ilha, ele cai e a câmera fica parada vendo. A tela escurece e ele volta a cair do alto no ponto inicial.
+
+Se quiser, posso tentar publicar de novo quando você liberar a permissão.

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html><body style="background:#111;color:#eee;font:16px monospace">
+<pre id="log">carregando...</pre>
+<img id="out">
+<script type="module">
+import { DiffusionPipeline, Generator } from "https://cdn.jsdelivr.net/npm/@huggingface/diffusers@0.0.1-preview.2/+esm";
+const log = (t) => (document.getElementById("log").textContent += "\n" + t);
+const p = new URLSearchParams(location.search);
+const prompt = p.get("prompt") || "A lighthouse on a cliff at dusk, oil painting";
+const model = "prism-ml/bonsai-image-ternary-4B-mlx-2bit";
+try {
+  log("WebGPU: " + (navigator.gpu ? "sim" : "não"));
+  const support = await DiffusionPipeline.checkAvailability(model);
+  if (!support.ok) throw new Error(support.reason);
+  let t = performance.now();
+  // 8 GB de memória: pesos no IndexedDB e cada etapa sobe para a GPU só quando é usada
+  const pipe = await DiffusionPipeline.from_pretrained(model, { device_map: "cpu" });
+  pipe.enable_model_cpu_offload();
+  log(`modelo carregado em ${((performance.now() - t) / 1000).toFixed(1)} s`);
+  t = performance.now();
+  const { images } = await pipe({ prompt, height: 512, width: 512, generator: new Generator().manual_seed(0) });
+  log(`imagem pronta em ${((performance.now() - t) / 1000).toFixed(1)} s`);
+  const blob = await images[0].toBlob();
+  document.getElementById("out").src = URL.createObjectURL(blob);
+  window.png = await new Promise((r) => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(blob); });
+  await pipe.dispose();
+  log("fim");
+} catch (e) { log("ERRO: " + e.message); window.erro = String(e); }
+</script>
+</body></html>

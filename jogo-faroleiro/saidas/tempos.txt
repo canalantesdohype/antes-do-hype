@@ -1,0 +1,3 @@
+etapa 1: 221 s, 9 turnos, modelos ['claude-haiku-5-5', 'claude-opus-5-5']
+etapa 2: 325 s, 18 turnos, modelos ['claude-haiku-5-5', 'claude-opus-5-5']
+etapa 3: 187 s, 15 turnos, modelos ['claude-haiku-5-5', 'claude-opus-5-5']

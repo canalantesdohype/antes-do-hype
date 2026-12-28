@@ -1,0 +1,27 @@
+Adicionei a missão ao `index.html`, mas ainda não a testei. Não consegui rodar o jogo nem conferir a sintaxe, porque o comando precisava da sua aprovação e ela não foi dada. Abra o arquivo no navegador para conferir. Se aparecer algum erro, me mande a mensagem do console.
+
+**Cristais e plataformas.** São 5 cristais coloridos que flutuam e giram, cada um com um facho de luz vertical para ser achado de longe:
+- **No chão:** dois, sem pulo.
+- **Pilar:** um no alto de um pilar, que pede um pulo.
+- **Degrau duplo:** um no topo, subindo por um degrau baixo e depois por uma plataforma flutuante mais alta.
+- **Fora da ilha:** um numa plataforma flutuante além da borda. Só se alcança pulando de um pilar, e quem erra cai e volta ao início.
+
+As plataformas têm topo onde dá para pisar e laterais que bloqueiam. Árvores e pedras não nascem em cima delas.
+
+**Ao começar:** um balão aponta para o topo do farol e escreve, letra por letra, "Minha luz está se apagando. Traga os cristais antes do amanhecer."
+
+**Contador e tempo:** no canto superior ficam o contador de cristais (0/5), o tempo de 1:30 com uma barra e uma linha dizendo o que fazer. Nos últimos 15 segundos o tempo fica vermelho, e nos últimos 10 toca um tique por segundo. O céu também vai clareando para um roxo de amanhecer conforme o tempo passa.
+
+**Ao pegar um cristal:** toca um som curto que sobe de tom a cada cristal e sai uma explosão de partículas da cor dele. Os cristais pegos ficam girando em volta da cabeça do robô. Os sons são gerados na hora pelo Web Audio, sem arquivos. O navegador só libera o som depois da primeira tecla ou clique.
+
+**Entrega:** com os 5, basta chegar perto do farol:
+- os cristais voam até a lâmpada;
+- o farol acende com um acorde, uma explosão dourada e dois feixes de luz girando;
+- o céu volta a escurecer;
+- aparece "Você salvou a noite" com o tempo usado (ex.: "Tempo usado: 47,3 s de 90 s").
+
+O painel fica no alto da tela para o farol aceso continuar à vista, e o robô ainda pode andar.
+
+**Se o tempo acabar:** toca um som descendente, o robô para e aparece "O farol apagou" com o botão "Tentar de novo". Enter também reinicia.
+
+Se cair da ilha no meio da missão, o robô volta ao início com os cristais que já pegou, e o tempo continua correndo.

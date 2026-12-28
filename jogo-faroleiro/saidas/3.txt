@@ -1,0 +1,5 @@
+**Tem:** tela de título com "Clique para jogar" (no celular, "Toque para jogar"), instruções de controle no título e no canto da tela, joystick e botão de pulo em telas de toque, layout para telas pequenas e celular deitado, e a missão completa (5 cristais, 90 s, vitória com farol aceso, derrota com "Tentar de novo"). Corrigi o robô que atravessava o chão quando o jogo rodava lento, a câmera que travava ao soltar um dos dedos, o tempo que continuava vermelho depois da vitória e o erro de favicon no console. Pegar o mesmo cristal duas vezes, pular sem parar no ar e cair durante a vitória já estavam protegidos.
+
+**Falta:** não rodei o jogo nem conferi a sintaxe, porque o comando precisava da sua aprovação e ela não foi dada. Então "sem erros no console" ainda não está confirmado. Também não há música, pausa, recorde salvo nem zoom com dois dedos, e a página ainda não foi publicada porque essa permissão também não foi concedida.
+
+**Precisa de uma pessoa:** abrir o `index.html` num computador e num celular, olhar o console, ajustar a dificuldade (90 s e o pulo até a plataforma fora da ilha), avaliar se os sons e o visual estão agradáveis e liberar a publicação.
